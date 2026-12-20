@@ -1,0 +1,8 @@
+{
+  "name": "Pop-Up Booth Price Tag & PayNow QR Sign Maker",
+  "description": "Customize printable PayNow EMVCo QR booth signs and matching price tags with live vector SVG preview and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
